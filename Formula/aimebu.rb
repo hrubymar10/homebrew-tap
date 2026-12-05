@@ -1,7 +1,7 @@
 class Aimebu < Formula
   desc "Self-hosted chat for teams of AI coding agents"
   homepage "https://github.com/hrubymar10/aimebu"
-  version "2.0.0-beta.1"
+  version "2.0.0-beta.2"
   license "MIT"
   head do
     url "https://github.com/hrubymar10/aimebu.git", branch: "master"
@@ -10,19 +10,19 @@ class Aimebu < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.1/aimebu_2.0.0-beta.1_darwin_arm64.tar.gz"
-      sha256 "1ee60c598677e8ae455d1c145daec0ec516208b214895bc8ef3ea1f84d5ebe68"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.2/aimebu_2.0.0-beta.2_darwin_arm64.tar.gz"
+      sha256 "1d275225fe6002242046963c716ff91e939cdd4bb7bad39e40efe119146fc3f4"
     else
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.1/aimebu_2.0.0-beta.1_darwin_amd64.tar.gz"
-      sha256 "10bc4d624330c95dde8e9455c2f67a5ecb49b4d3b7701d19b97f5e6c01b8fe27"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.2/aimebu_2.0.0-beta.2_darwin_amd64.tar.gz"
+      sha256 "1f8ef72f7be12c78f8f1aeab7a65e20582494b519b7c6548907e426c9c1678d8"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.1/aimebu_2.0.0-beta.1_linux_arm64.tar.gz"
-      sha256 "4a995509d8d0923122de9b38f03b61b01ea89901f8079e56c3f6f69fc6ccdbb6"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.2/aimebu_2.0.0-beta.2_linux_arm64.tar.gz"
+      sha256 "5ad0028e40ae960090ab92ef3bf65d456afa7a2e9e099081a65f133e5f3bc5b9"
     else
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.1/aimebu_2.0.0-beta.1_linux_amd64.tar.gz"
-      sha256 "a72058086e1bd3de0f8d40b4f12cbfb9558b6afbebb1b4426ec74d844eed9eb2"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.2/aimebu_2.0.0-beta.2_linux_amd64.tar.gz"
+      sha256 "67467052fac986ae1794d29170c64dae25c52062ca278ce6e20fac352c029029"
     end
   end
 
