@@ -1,7 +1,7 @@
 class Aimebu < Formula
   desc "Self-hosted chat for teams of AI coding agents"
   homepage "https://github.com/hrubymar10/aimebu"
-  version "2.0.0-beta.2"
+  version "2.0.0-beta.3"
   license "MIT"
   head do
     url "https://github.com/hrubymar10/aimebu.git", branch: "master"
@@ -10,19 +10,19 @@ class Aimebu < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.2/aimebu_2.0.0-beta.2_darwin_arm64.tar.gz"
-      sha256 "1d275225fe6002242046963c716ff91e939cdd4bb7bad39e40efe119146fc3f4"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.3/aimebu_2.0.0-beta.3_darwin_arm64.tar.gz"
+      sha256 "77a6d5f34176da4ce020ea193dae268fa1167607ea414366b52365b37aa5ac2f"
     else
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.2/aimebu_2.0.0-beta.2_darwin_amd64.tar.gz"
-      sha256 "1f8ef72f7be12c78f8f1aeab7a65e20582494b519b7c6548907e426c9c1678d8"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.3/aimebu_2.0.0-beta.3_darwin_amd64.tar.gz"
+      sha256 "1d2edac05080fc99085f1beea461970fb852ca31e537faebdcad6707bcc8f54d"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.2/aimebu_2.0.0-beta.2_linux_arm64.tar.gz"
-      sha256 "5ad0028e40ae960090ab92ef3bf65d456afa7a2e9e099081a65f133e5f3bc5b9"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.3/aimebu_2.0.0-beta.3_linux_arm64.tar.gz"
+      sha256 "25d23ed72a3b4e0e88a627ee1af25382beda90d533cbe7fb4cf3e3b1951c605a"
     else
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.2/aimebu_2.0.0-beta.2_linux_amd64.tar.gz"
-      sha256 "67467052fac986ae1794d29170c64dae25c52062ca278ce6e20fac352c029029"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.3/aimebu_2.0.0-beta.3_linux_amd64.tar.gz"
+      sha256 "45bbc2c4ea0415a86db9032c04396647bbee277aa3cd5b36573a9ebfaf07420e"
     end
   end
 
