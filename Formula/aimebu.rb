@@ -1,7 +1,7 @@
 class Aimebu < Formula
   desc "Self-hosted chat for teams of AI coding agents"
   homepage "https://github.com/hrubymar10/aimebu"
-  version "2.0.0-beta.4"
+  version "2.0.0-beta.5"
   license "MIT"
   head do
     url "https://github.com/hrubymar10/aimebu.git", branch: "master"
@@ -10,19 +10,19 @@ class Aimebu < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.4/aimebu_2.0.0-beta.4_darwin_arm64.tar.gz"
-      sha256 "5365167d0ff8c6fedfc131493b48cd7b12cedb4906a249f0ed08da1be0fda087"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.5/aimebu_2.0.0-beta.5_darwin_arm64.tar.gz"
+      sha256 "3cbed80134fddab072511dd04ee3c2d158aa3c69df618a9f17903194c486cfb9"
     else
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.4/aimebu_2.0.0-beta.4_darwin_amd64.tar.gz"
-      sha256 "30a4f98563cf28d433c49a14c7a15a32bc160cd1ee1a7235c7ac92e5355f24eb"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.5/aimebu_2.0.0-beta.5_darwin_amd64.tar.gz"
+      sha256 "e45caeaf7c391ac0206fe07aa9d0748c17ea3e3cceb16df0e4d9c51b348713f4"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.4/aimebu_2.0.0-beta.4_linux_arm64.tar.gz"
-      sha256 "5fcdf9500430abf202db687f6e8e572a8eab010d476566121a838e36c3364168"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.5/aimebu_2.0.0-beta.5_linux_arm64.tar.gz"
+      sha256 "a8d04b23a8debb61443278007e13b56231f0e1e424e0e3ff2c166d9403ba92fa"
     else
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.4/aimebu_2.0.0-beta.4_linux_amd64.tar.gz"
-      sha256 "a1c7d20e8dda3b33ea1f089d0edb64ebf06cb437630e9fbc86d6405e89e05edc"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.5/aimebu_2.0.0-beta.5_linux_amd64.tar.gz"
+      sha256 "6ca582a835ecd09f77a118db2336d19befcd3333683ec29198aff696dc76e3f3"
     end
   end
 
