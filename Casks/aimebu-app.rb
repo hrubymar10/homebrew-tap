@@ -1,6 +1,6 @@
 cask "aimebu-app" do
-  version "2.0.0-beta.6"
-  sha256 "d48e412d31c0281586c09ad38b80c77a314613eae5d00ca3106460f2fd58b142"
+  version "2.0.0-beta.7"
+  sha256 "fb6da5e1ef239f17aea89b802abf67d9afce9a512251da0d6312ebe3fe06bfbb"
 
   url "https://github.com/hrubymar10/aimebu/releases/download/v#{version}/aimebu-app-mac-v#{version}.zip"
   name "aimebu"
@@ -13,7 +13,7 @@ cask "aimebu-app" do
     strategy :page_match
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "aimebu.app"
 
