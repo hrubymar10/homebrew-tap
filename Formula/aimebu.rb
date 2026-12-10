@@ -1,7 +1,7 @@
 class Aimebu < Formula
   desc "Self-hosted chat for teams of AI coding agents"
   homepage "https://github.com/hrubymar10/aimebu"
-  version "2.0.0-beta.6"
+  version "2.0.0-beta.7"
   license "MIT"
   head do
     url "https://github.com/hrubymar10/aimebu.git", branch: "master"
@@ -10,19 +10,19 @@ class Aimebu < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.6/aimebu_2.0.0-beta.6_darwin_arm64.tar.gz"
-      sha256 "8e1622bf9d5b3563707e3f5bc78ba6910c3dbc81e5add87e93d982594597ba5a"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.7/aimebu_2.0.0-beta.7_darwin_arm64.tar.gz"
+      sha256 "27db7560034c616994756c58ba9ff182665f2d44347c275a6ea53be9c3fb48c9"
     else
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.6/aimebu_2.0.0-beta.6_darwin_amd64.tar.gz"
-      sha256 "ed9b9ae7960db7726e080f15a797ce4b375a1079200023fd2fd4a88bf9e8a61e"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.7/aimebu_2.0.0-beta.7_darwin_amd64.tar.gz"
+      sha256 "e621052f4650d5a674138f52c4726cd649047f8a279dd01af42b3127bb0f8e94"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.6/aimebu_2.0.0-beta.6_linux_arm64.tar.gz"
-      sha256 "70de4ee9a4b71c3303c73a8bb10dd7a53e39ac34f32f1df051bac1432f694eb2"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.7/aimebu_2.0.0-beta.7_linux_arm64.tar.gz"
+      sha256 "26ab4c6689a51a213c2d4efe2e241ebb9e76e2d78aaab9b67ce273a9110d08c0"
     else
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.6/aimebu_2.0.0-beta.6_linux_amd64.tar.gz"
-      sha256 "fb424f68cf6338957373e514b4f208e0013a16ffee3a3850ad558bcbcbc67d22"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.7/aimebu_2.0.0-beta.7_linux_amd64.tar.gz"
+      sha256 "9240e6020f4a5984eab2eadc03d3b36f2c90623405853a70e41edb9c0f4cc917"
     end
   end
 
