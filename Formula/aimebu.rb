@@ -1,7 +1,7 @@
 class Aimebu < Formula
   desc "Self-hosted chat for teams of AI coding agents"
   homepage "https://github.com/hrubymar10/aimebu"
-  version "2.0.0-beta.7"
+  version "2.0.0-rc.1"
   license "MIT"
   head do
     url "https://github.com/hrubymar10/aimebu.git", branch: "master"
@@ -10,19 +10,19 @@ class Aimebu < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.7/aimebu_2.0.0-beta.7_darwin_arm64.tar.gz"
-      sha256 "27db7560034c616994756c58ba9ff182665f2d44347c275a6ea53be9c3fb48c9"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-rc.1/aimebu_2.0.0-rc.1_darwin_arm64.tar.gz"
+      sha256 "5efa1e84953ab020c2fe6da04300c03dfed4358d8ff065e35b241f7bc6db62ff"
     else
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.7/aimebu_2.0.0-beta.7_darwin_amd64.tar.gz"
-      sha256 "e621052f4650d5a674138f52c4726cd649047f8a279dd01af42b3127bb0f8e94"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-rc.1/aimebu_2.0.0-rc.1_darwin_amd64.tar.gz"
+      sha256 "93a75697fde517cffff8eae34d88eb6eaab18fed25cbe2a34413f501c7f347a4"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.7/aimebu_2.0.0-beta.7_linux_arm64.tar.gz"
-      sha256 "26ab4c6689a51a213c2d4efe2e241ebb9e76e2d78aaab9b67ce273a9110d08c0"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-rc.1/aimebu_2.0.0-rc.1_linux_arm64.tar.gz"
+      sha256 "1139ae2309debd5d7bdd704453fe02fcd8500772e6576c52d607a72f1a2d27ad"
     else
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-beta.7/aimebu_2.0.0-beta.7_linux_amd64.tar.gz"
-      sha256 "9240e6020f4a5984eab2eadc03d3b36f2c90623405853a70e41edb9c0f4cc917"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-rc.1/aimebu_2.0.0-rc.1_linux_amd64.tar.gz"
+      sha256 "8681d59c41e11a0fa3b855bb8f49a5c1975ee01d88cb7e516f0f55db7ed4e3e2"
     end
   end
 
