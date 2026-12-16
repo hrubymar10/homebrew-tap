@@ -1,7 +1,7 @@
 class Aimebu < Formula
   desc "Self-hosted chat for teams of AI coding agents"
   homepage "https://github.com/hrubymar10/aimebu"
-  version "2.0.0-rc.5"
+  version "2.0.0-rc.6"
   license "MIT"
   head do
     url "https://github.com/hrubymar10/aimebu.git", branch: "master"
@@ -10,19 +10,19 @@ class Aimebu < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-rc.5/aimebu_2.0.0-rc.5_darwin_arm64.tar.gz"
-      sha256 "6cd49e102ce943f0a93ea87b2723a6cb8c7dbc8181476ce667e136f9b641f5af"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-rc.6/aimebu_2.0.0-rc.6_darwin_arm64.tar.gz"
+      sha256 "28feb8dd36441d8c4da175a18f9642d093a47a99987806c544e161d89c74a52d"
     else
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-rc.5/aimebu_2.0.0-rc.5_darwin_amd64.tar.gz"
-      sha256 "26296a2894efd4da4ec71b063df24e240fd752b1d8208d29f2fb3c408c5f17fe"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-rc.6/aimebu_2.0.0-rc.6_darwin_amd64.tar.gz"
+      sha256 "63ea6849c9fb6036aca6d6fcd34ba074d4e2086c072a61e087b68f0425caff31"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-rc.5/aimebu_2.0.0-rc.5_linux_arm64.tar.gz"
-      sha256 "93ae440ed5747cd3f208cda2ea9adb95bfdaff52c7ea351587aaa81e0f3ba482"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-rc.6/aimebu_2.0.0-rc.6_linux_arm64.tar.gz"
+      sha256 "76791f78f6069654241a1fb77680a3a36c258f7bc56f51d4f81fa35fa3ca708e"
     else
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-rc.5/aimebu_2.0.0-rc.5_linux_amd64.tar.gz"
-      sha256 "d4ce2011a0597e7347efe5d50227d5c4b41092d9cb0dc39d6ae8192bc77dbe73"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0-rc.6/aimebu_2.0.0-rc.6_linux_amd64.tar.gz"
+      sha256 "8cd09f59c531538dbc81a7c8eb5d1dc5afa913375bfc1ec9d0c56fa32c5fa00e"
     end
   end
 
