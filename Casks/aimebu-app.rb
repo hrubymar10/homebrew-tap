@@ -1,6 +1,6 @@
 cask "aimebu-app" do
-  version "2.0.0"
-  sha256 "e06f6c5d950d31b8cc07c4ea271f876650daec8aa2ca99f95150124ce3ebe937"
+  version "2.0.1"
+  sha256 "20e72707be409f4c2a380299ffe6d051666edeeb2c554b6c22a27014abe8fa05"
 
   url "https://github.com/hrubymar10/aimebu/releases/download/v#{version}/aimebu-app-mac-v#{version}.zip"
   name "aimebu"
