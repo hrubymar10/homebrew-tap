@@ -1,7 +1,7 @@
 class Aimebu < Formula
   desc "Self-hosted chat for teams of AI coding agents"
   homepage "https://github.com/hrubymar10/aimebu"
-  version "2.0.0"
+  version "2.0.1"
   license "MIT"
   head do
     url "https://github.com/hrubymar10/aimebu.git", branch: "master"
@@ -10,19 +10,19 @@ class Aimebu < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0/aimebu_2.0.0_darwin_arm64.tar.gz"
-      sha256 "e669a267ad7cfc181206f5579c209f3220b72b1bc362334e4210b5a326008766"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.1/aimebu_2.0.1_darwin_arm64.tar.gz"
+      sha256 "a518b280f3b0af0bdd6d9c7dac96e8f9312c229d6cdbc99bc082d78e7e9338b8"
     else
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0/aimebu_2.0.0_darwin_amd64.tar.gz"
-      sha256 "d710a5e8aadfd359b832fb9212973f7c96eaf775f056deb7c1386842f6a73562"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.1/aimebu_2.0.1_darwin_amd64.tar.gz"
+      sha256 "34178c472202d46b36dae7a098e08a402e0b2863463072a80759f14dee871a00"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0/aimebu_2.0.0_linux_arm64.tar.gz"
-      sha256 "56bf3aab0d2129c3f51474fa3fee82682bd8d01d308b1a3f792751fe91a7ac45"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.1/aimebu_2.0.1_linux_arm64.tar.gz"
+      sha256 "8262beb6cb6be055e75429565b7aea7370660156b1afdd67ea88d8bde450d799"
     else
-      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.0/aimebu_2.0.0_linux_amd64.tar.gz"
-      sha256 "f0136ff02567ef761400ac106e9c053bdbd9f2e34ca219957c112e41f3b133d4"
+      url "https://github.com/hrubymar10/aimebu/releases/download/v2.0.1/aimebu_2.0.1_linux_amd64.tar.gz"
+      sha256 "44fe023fa47f9fff2631e5dca7465834ebe97a869c934e72b8e2aa90c6ff193f"
     end
   end
 
